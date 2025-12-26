@@ -1,0 +1,164 @@
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+    padding: 20px;
+  }
+  
+  .modal {
+    background: #fff;
+    max-width: 720px;
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    animation: fadeIn 0.25s ease;
+  }
+  
+  /* Close Button */
+  .modal .close-btn {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: none;
+    background: #fff;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  }
+  
+  /* Image Section */
+  .modal .modal-image {
+    background: #000;
+    overflow: hidden;
+    max-height: 520px;
+    max-width: 720px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .modal .modal-image img {
+    max-width: 120%;
+    max-height: 120%;
+    object-fit: contain;
+    
+  }
+  
+  /* Content */
+  .modal .modal-content {
+    padding: 28px 30px 32px;
+    margin: 0 auto;
+  }
+  
+  .modal .modal-content h2 {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  
+  .modal .artist {
+    font-size: 15px;
+    color: #777;
+  }
+  
+  .modal .divider {
+    height: 1px;
+    background: #e6e6e6;
+    margin: 18px 0;
+  }
+  
+  .modal .modal-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #444;
+    margin-bottom: 20px;
+  }
+  
+  .modal .read-more {
+    font-size: 14px;
+    font-weight: 500;
+    color: #000;
+    text-decoration: none;
+  }
+  
+  .modal.read-more:hover {
+    text-decoration: underline;
+  }
+  
+  /* Animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: scale(0.96);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  /* Small screens: tablets and below */
+@media (max-width: 768px) {
+  .modal {
+    max-width: 90%;
+  }
+
+  .modal .modal-image {
+    max-height: 300px;
+  }
+
+  .modal .modal-content {
+    padding: 20px 20px 24px;
+    max-width: 90%;
+  }
+
+  .modal .modal-content h2 {
+    font-size: 22px;
+  }
+
+  .modal .modal-content p {
+    font-size: 14px;
+    max-width: 100%;
+  }
+}
+
+/* Extra small screens: mobile phones */
+@media (max-width: 480px) {
+  .modal {
+    max-width: 95%;
+  }
+
+  .modal .modal-image {
+    max-height: 220px;
+  }
+
+  .modal .modal-content {
+    padding: 16px 16px 20px;
+  }
+
+  .modal .modal-content h2 {
+    font-size: 20px;
+  }
+
+  .modal .modal-content p {
+    font-size: 10px;
+  }
+
+  .modal .close-btn {
+    width: 30px;
+    height: 30px;
+    font-size: 20px;
+    top: 10px;
+    right: 10px;
+  }
+}
+
+  

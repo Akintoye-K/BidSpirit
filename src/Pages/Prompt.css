@@ -1,0 +1,259 @@
+.name-page {
+  background: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.name-page .card {
+  width: 100%;
+  max-width: 520px;
+  text-align: center;
+  padding: 40px 24px 20px;
+}
+
+/* Logo */
+.name-page .card .prompt-logo {
+  max-width: 200px;
+  margin-bottom: 48px;
+  background: none;
+}
+
+/* Heading */
+.name-page .card h1 {
+  font-size: 44px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #000;
+}
+
+/* Subtitle */
+.name-page .subtitle {
+  font-size: 18px;
+  color: #777;
+  margin-bottom: 48px;
+  line-height: 1.6;
+}
+
+/* Form */
+.name-page .form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: center;
+}
+
+/* Inputs */
+.name-page .form input {
+  width: 100%;
+  padding: 18px 24px;
+  border-radius: 999px;
+  border: 1px solid #e0e0e0;
+  font-size: 15px;
+}
+
+.name-page .form input::placeholder {
+  color: #aaa;
+}
+
+.name-page .form input:focus {
+  outline: none;
+  border-color: #000;
+}
+
+/* Button */
+.name-page .form button {
+  margin-top: 10px;
+  padding: 18px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(180deg, #111, #000);
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.name-page .form button:hover {
+  opacity: 0.92;
+}
+
+/* Footer */
+.name-page footer {
+  margin-top: 90px;
+  font-size: 16px;
+  color: #aaa;
+}
+
+/* Responsiveness */
+.name-page {
+  background: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.name-page .card {
+  width: 100%;
+  max-width: 520px;
+  text-align: center;
+  padding: 40px 24px 20px;
+}
+
+/* Logo */
+.name-page .card .prompt-logo {
+  max-width: 200px;
+  margin-bottom: 48px;
+  background: none;
+}
+
+/* Heading */
+.name-page .card h1 {
+  font-size: 44px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #000;
+}
+
+/* Subtitle */
+.name-page .subtitle {
+  font-size: 18px;
+  color: #777;
+  margin-bottom: 48px;
+  line-height: 1.6;
+}
+
+/* Form */
+.name-page .form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: center;
+}
+
+/* Inputs */
+.name-page .form input {
+  width: 100%;
+  padding: 18px 24px;
+  border-radius: 999px;
+  border: 1px solid #e0e0e0;
+  font-size: 15px;
+}
+
+.name-page .form input::placeholder {
+  color: #aaa;
+}
+
+.name-page .form input:focus {
+  outline: none;
+  border-color: #000;
+}
+
+/* Button */
+.name-page .form button {
+  margin-top: 10px;
+  padding: 18px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(180deg, #111, #000);
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.name-page .form button:hover {
+  opacity: 0.92;
+}
+
+/* Footer */
+.name-page footer {
+  margin-top: 90px;
+  font-size: 16px;
+  color: #aaa;
+}
+
+/* Responsiveness */
+@media (max-width: 480px) {
+  .name-page .card .prompt-logo {
+    max-width: 120px;
+    margin-bottom: 20px;
+  }
+  .name-page {
+    padding: 24px 16px;
+    align-items: flex-start;
+  }
+
+  .name-page .card {
+    padding: 32px 16px 16px;
+  }
+
+  .name-page .card h1 {
+    font-size: 34px;
+    line-height: 1.2;
+  }
+
+  .name-page .subtitle {
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+
+  .name-page .form input {
+    padding: 16px 20px;
+    font-size: 14px;
+  }
+
+  .name-page .form button {
+    padding: 16px;
+    font-size: 14px;
+  }
+
+  .name-page footer {
+    margin-top: 48px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .name-page .card h1 {
+    font-size: 30px;
+  }
+
+  .name-page .subtitle {
+    font-size: 13px;
+  }
+
+  .name-page .card .prompt-logo {
+    max-width: 130px;
+    margin-bottom: 32px;
+  }
+}
+
+@media (max-height: 650px) {
+  .name-page {
+    align-items: flex-start;
+    padding-top: 32px;
+  }
+
+  .name-page footer {
+    margin-top: 40px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .name-page .card {
+    max-width: 600px;
+  }
+
+  .name-page .card h1 {
+    font-size: 48px;
+  }
+
+  .name-page .subtitle {
+    font-size: 20px;
+  }
+}
